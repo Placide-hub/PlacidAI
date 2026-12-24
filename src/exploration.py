@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 
 # Chemin du dataset
 RACINE = Path(__file__).resolve().parent.parent
-CHEMIN_CSV = RACINE / "donnees" / "StudentPerformanceFactors_Dataset.csv"
+CHEMIN_CSV = RACINE / "dataset" / "StudentPerformanceFactors_Dataset.csv"
 
 
 def explorer_donnees():
